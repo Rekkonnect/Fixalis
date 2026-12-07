@@ -1,0 +1,9 @@
+<Project>
+  <!--
+    Marks a project that references the Fixalis analyzer package. The package is
+    an analyzer-only development dependency; no runtime assembly is referenced.
+  -->
+  <PropertyGroup>
+    <FixalisPackageImported>true</FixalisPackageImported>
+  </PropertyGroup>
+</Project>

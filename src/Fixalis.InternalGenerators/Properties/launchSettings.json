@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Fixalis.InternalGenerators": {
+      "commandName": "DebugRoslynComponent",
+      "targetProject": "..\\Fixalis\\Fixalis.csproj"
+    }
+  }
+}

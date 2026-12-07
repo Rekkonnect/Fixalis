@@ -1,0 +1,7 @@
+<Project>
+
+  <PropertyGroup>
+    <Configurations>Debug;Release</Configurations>
+  </PropertyGroup>
+
+</Project>

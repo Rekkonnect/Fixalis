@@ -1,0 +1,40 @@
+name: Analyzer idea
+description: Propose a new rule, a missing case, or a better diagnostic
+title: "[Rule]: "
+labels: ["analyzer"]
+body:
+  - type: textarea
+    id: pattern
+    attributes:
+      label: Pattern
+      description: What code shape should be reported?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: The bug, performance cost, or maintenance risk the pattern causes.
+    validations:
+      required: true
+  - type: textarea
+    id: bad
+    attributes:
+      label: Example to report
+      render: csharp
+    validations:
+      required: true
+  - type: textarea
+    id: good
+    attributes:
+      label: Preferred shape
+      render: csharp
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Documentation, analyzer implementations, or prior art.
+    validations:
+      required: false

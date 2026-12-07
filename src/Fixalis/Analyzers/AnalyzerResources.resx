@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FXL0001_MessageFormat" xml:space="preserve">
+    <value>Define Task-awaiting methods as asynchronous to avoid using Task.Wait and blocking the executing thread</value>
+  </data>
+  <data name="FXL0001_Title" xml:space="preserve">
+    <value>Avoid using Task.Wait</value>
+  </data>
+  <data name="FXL0002_MessageFormat" xml:space="preserve">
+    <value>Prefer using Task-returning methods and properly awaiting them on async methods without the usage of Task.Wait to avoid blocking the executing thread</value>
+  </data>
+  <data name="FXL0002_Title" xml:space="preserve">
+    <value>Avoid using Task.Wait</value>
+  </data>
+  <data name="FXL0003_MessageFormat" xml:space="preserve">
+    <value>Non-trivial work inside accessors is discouraged, and its best to replace the accessor with a method</value>
+  </data>
+  <data name="FXL0003_Title" xml:space="preserve">
+    <value>Only perform trivial operations inside accessors</value>
+  </data>
+  <data name="FXL0004_MessageFormat" xml:space="preserve">
+    <value>Prefer declaring methods as static if they do not access instance members</value>
+  </data>
+  <data name="FXL0004_Title" xml:space="preserve">
+    <value>The method can be made static</value>
+  </data>
+  <data name="FXL0005_MessageFormat" xml:space="preserve">
+    <value>Classes that have no base types and no instance members should be static</value>
+  </data>
+  <data name="FXL0005_Title" xml:space="preserve">
+    <value>The class can be made static</value>
+  </data>
+  <data name="FXL0006_MessageFormat" xml:space="preserve">
+    <value>Thread-sensitive logic should not be performed in static initialization context to avoid deadlocks</value>
+  </data>
+  <data name="FXL0006_Title" xml:space="preserve">
+    <value>Avoid blocking the thread in static initialization context</value>
+  </data>
+  <data name="FXL0017_MessageFormat" xml:space="preserve">
+    <value>Nullability attribute '{0}' is used incorrectly on this member</value>
+  </data>
+  <data name="FXL0017_Title" xml:space="preserve">
+    <value>Nullability attribute misuse detected</value>
+  </data>
+  <data name="FXL0018_MessageFormat" xml:space="preserve">
+    <value>Null check on non-nullable symbol '{0}' is redundant</value>
+  </data>
+  <data name="FXL0018_Title" xml:space="preserve">
+    <value>Redundant null check on non-nullable symbol</value>
+  </data>
+  <data name="FXL0019_MessageFormat" xml:space="preserve">
+    <value>Prefer 'is null' over '== null' for clarity and to avoid operator overload issues</value>
+  </data>
+  <data name="FXL0019_Title" xml:space="preserve">
+    <value>Prefer 'is null' over '== null'</value>
+  </data>
+  <data name="FXL0020_MessageFormat" xml:space="preserve">
+    <value>CancellationToken is available in scope but not passed; consider passing it instead of 'default'</value>
+  </data>
+  <data name="FXL0020_Title" xml:space="preserve">
+    <value>CancellationToken available but not passed</value>
+  </data>
+  <data name="FXL0021_MessageFormat" xml:space="preserve">
+    <value>Avoid using tuples; consider using a named type instead</value>
+  </data>
+  <data name="FXL0021_Title" xml:space="preserve">
+    <value>Avoid using tuples</value>
+  </data>
+  <data name="FXL0022_MessageFormat" xml:space="preserve">
+    <value>Avoid using '{0}' type name; use the tuple syntax instead</value>
+  </data>
+  <data name="FXL0022_Title" xml:space="preserve">
+    <value>Avoid using ValueTuple/Tuple type name</value>
+  </data>
+  <data name="FXL0023_MessageFormat" xml:space="preserve">
+    <value>Prefer naming tuple field '{0}' for clarity</value>
+  </data>
+  <data name="FXL0023_Title" xml:space="preserve">
+    <value>Prefer naming tuple fields</value>
+  </data>
+  <data name="FXL0024_MessageFormat" xml:space="preserve">
+    <value>Tuple field names don't match between source and target</value>
+  </data>
+  <data name="FXL0024_Title" xml:space="preserve">
+    <value>Unmatched tuple field names</value>
+  </data>
+  <data name="FXL0025_MessageFormat" xml:space="preserve">
+    <value>Global using should be placed in a dedicated file containing only global usings</value>
+  </data>
+  <data name="FXL0025_Title" xml:space="preserve">
+    <value>Global using in file with other elements</value>
+  </data>
+  <data name="FXL0026_MessageFormat" xml:space="preserve">
+    <value>Type identifier '{0}' may conflict with imported namespaces</value>
+  </data>
+  <data name="FXL0026_Title" xml:space="preserve">
+    <value>Conflictable type identifier</value>
+  </data>
+  <data name="FXL0027_MessageFormat" xml:space="preserve">
+    <value>Redundant namespace alias '{0}' can be removed</value>
+  </data>
+  <data name="FXL0027_Title" xml:space="preserve">
+    <value>Redundant namespace alias</value>
+  </data>
+  <data name="FXL0028_MessageFormat" xml:space="preserve">
+    <value>Dynamic expression could be statically typed</value>
+  </data>
+  <data name="FXL0028_Title" xml:space="preserve">
+    <value>Dynamic code that could be static</value>
+  </data>
+  <data name="FXL0029_MessageFormat" xml:space="preserve">
+    <value>Dynamic member access may fail at runtime</value>
+  </data>
+  <data name="FXL0029_Title" xml:space="preserve">
+    <value>Dynamic member access will fail</value>
+  </data>
+  <data name="FXL0030_MessageFormat" xml:space="preserve">
+    <value>Invalid BindingFlags combination that will return no results</value>
+  </data>
+  <data name="FXL0030_Title" xml:space="preserve">
+    <value>Invalid BindingFlags combination</value>
+  </data>
+  <data name="FXL0031_MessageFormat" xml:space="preserve">
+    <value>Prefer nameof for member name in reflection call</value>
+  </data>
+  <data name="FXL0031_Title" xml:space="preserve">
+    <value>Prefer nameof for reflection</value>
+  </data>
+  <data name="FXL0033_MessageFormat" xml:space="preserve">
+    <value>Switch cases should be in enum declaration order</value>
+  </data>
+  <data name="FXL0033_Title" xml:space="preserve">
+    <value>Switch cases not in enum declaration order</value>
+  </data>
+  <data name="FXL0034_MessageFormat" xml:space="preserve">
+    <value>Unintended pattern matching for Enum type</value>
+  </data>
+  <data name="FXL0034_Title" xml:space="preserve">
+    <value>Unintended enum pattern matching</value>
+  </data>
+  <data name="FXL0035_MessageFormat" xml:space="preserve">
+    <value>Consider placing constant on the right-hand side of comparison</value>
+  </data>
+  <data name="FXL0035_Title" xml:space="preserve">
+    <value>Constant on LHS of comparison</value>
+  </data>
+  <data name="FXL0036_MessageFormat" xml:space="preserve">
+    <value>Contract invocation may be elided in Release builds</value>
+  </data>
+  <data name="FXL0036_Title" xml:space="preserve">
+    <value>Contract invocation elided in Release</value>
+  </data>
+  <data name="FXL0037_MessageFormat" xml:space="preserve">
+    <value>Unnecessary list allocation; consider using nullable list with conditional initialization</value>
+  </data>
+  <data name="FXL0037_Title" xml:space="preserve">
+    <value>Unnecessary list allocation</value>
+  </data>
+  <data name="FXL0038_MessageFormat" xml:space="preserve">
+    <value>Unnecessary empty string allocation; use string.Empty instead</value>
+  </data>
+  <data name="FXL0038_Title" xml:space="preserve">
+    <value>Empty string allocation</value>
+  </data>
+  <data name="FXL0039_MessageFormat" xml:space="preserve">
+    <value>Unnecessary ref keyword on reference type parameter</value>
+  </data>
+  <data name="FXL0039_Title" xml:space="preserve">
+    <value>Unnecessary ref on reference type</value>
+  </data>
+  <data name="FXL0040_MessageFormat" xml:space="preserve">
+    <value>Struct parameter mutation without ref may not propagate</value>
+  </data>
+  <data name="FXL0040_Title" xml:space="preserve">
+    <value>Struct parameter mutation without ref</value>
+  </data>
+  <data name="FXL0041_MessageFormat" xml:space="preserve">
+    <value>Unsafe.SizeOf should not be used on reference types</value>
+  </data>
+  <data name="FXL0041_Title" xml:space="preserve">
+    <value>Unsafe.SizeOf on reference type</value>
+  </data>
+  <data name="FXL0042_MessageFormat" xml:space="preserve">
+    <value>CancellationToken is available but not passed; consider passing it instead of 'default'</value>
+  </data>
+  <data name="FXL0042_Title" xml:space="preserve">
+    <value>CancellationToken available but not passed</value>
+  </data>
+  <data name="FXL0043_MessageFormat" xml:space="preserve">
+    <value>Method should accept CancellationToken parameter</value>
+  </data>
+  <data name="FXL0043_Title" xml:space="preserve">
+    <value>Method should accept CancellationToken</value>
+  </data>
+  <data name="FXL0044_MessageFormat" xml:space="preserve">
+    <value>Method with '{0}' attribute should accept CancellationToken parameter</value>
+  </data>
+  <data name="FXL0044_Title" xml:space="preserve">
+    <value>Missing CancellationToken for attributed method</value>
+  </data>
+  <data name="FXL0046_MessageFormat" xml:space="preserve">
+    <value>APM pattern (BeginInvoke/EndInvoke) can be modernized to Task-based async</value>
+  </data>
+  <data name="FXL0046_Title" xml:space="preserve">
+    <value>APM pattern can be modernized</value>
+  </data>
+  <data name="FXL0047_MessageFormat" xml:space="preserve">
+    <value>Default interface method may not be supported on target runtime</value>
+  </data>
+  <data name="FXL0047_Title" xml:space="preserve">
+    <value>Default interface method not supported</value>
+  </data>
+  <data name="FXL0048_MessageFormat" xml:space="preserve">
+    <value>LINQ filtering order can be optimized; consider moving Where before expensive operations</value>
+  </data>
+  <data name="FXL0048_Title" xml:space="preserve">
+    <value>LINQ filtering order can be optimized</value>
+  </data>
+  <data name="FXL0049_MessageFormat" xml:space="preserve">
+    <value>Argument passed as unused parameter in override method</value>
+  </data>
+  <data name="FXL0049_Title" xml:space="preserve">
+    <value>Argument passed as unused parameter in override</value>
+  </data>
+  <data name="FXL0050_MessageFormat" xml:space="preserve">
+    <value>Prefer callbacks or observable patterns over events</value>
+  </data>
+  <data name="FXL0050_Title" xml:space="preserve">
+    <value>Avoid events</value>
+  </data>
+  <data name="FXL0051_MessageFormat" xml:space="preserve">
+    <value>Prefer a while loop or a for loop with an explicit condition over do-while</value>
+  </data>
+  <data name="FXL0051_Title" xml:space="preserve">
+    <value>Avoid do-while loops</value>
+  </data>
+  <data name="FXL0052_MessageFormat" xml:space="preserve">
+    <value>Extract the complex while condition into a named boolean or method</value>
+  </data>
+  <data name="FXL0052_Title" xml:space="preserve">
+    <value>Complex while condition</value>
+  </data>
+  <data name="FXL0053_MessageFormat" xml:space="preserve">
+    <value>Argument exception should reference the offending parameter name</value>
+  </data>
+  <data name="FXL0053_Title" xml:space="preserve">
+    <value>Argument exception should reference the parameter name</value>
+  </data>
+  <data name="FXL0054_MessageFormat" xml:space="preserve">
+    <value>CancellationToken should be the last parameter</value>
+  </data>
+  <data name="FXL0054_Title" xml:space="preserve">
+    <value>CancellationToken parameter should be last</value>
+  </data>
+  <data name="FXL0055_MessageFormat" xml:space="preserve">
+    <value>Use throw; instead of throw exception; to preserve the stack trace</value>
+  </data>
+  <data name="FXL0055_Title" xml:space="preserve">
+    <value>Rethrow loses the original stack trace</value>
+  </data>
+  <data name="FXL0056_MessageFormat" xml:space="preserve">
+    <value>Do not throw from a finally block</value>
+  </data>
+  <data name="FXL0056_Title" xml:space="preserve">
+    <value>Throwing in finally masks the original exception</value>
+  </data>
+  <data name="FXL0057_MessageFormat" xml:space="preserve">
+    <value>Locking on this, typeof(...), strings or public members can cause cross-boundary deadlocks</value>
+  </data>
+  <data name="FXL0057_Title" xml:space="preserve">
+    <value>Lock on a weak identity object</value>
+  </data>
+  <data name="FXL0058_MessageFormat" xml:space="preserve">
+    <value>Override changes a default parameter value or params modifier</value>
+  </data>
+  <data name="FXL0058_Title" xml:space="preserve">
+    <value>Override changes base signature modifiers</value>
+  </data>
+  <data name="FXL0059_MessageFormat" xml:space="preserve">
+    <value>Public static mutable fields expose global mutable state</value>
+  </data>
+  <data name="FXL0059_Title" xml:space="preserve">
+    <value>Public static mutable field</value>
+  </data>
+  <data name="FXL0060_MessageFormat" xml:space="preserve">
+    <value>ThrowIfNull is ineffective on a non-nullable value type</value>
+  </data>
+  <data name="FXL0060_Title" xml:space="preserve">
+    <value>ThrowIfNull on a value type</value>
+  </data>
+  <data name="FXL0061_MessageFormat" xml:space="preserve">
+    <value>Prefer the canonical BCL constant or empty allocation</value>
+  </data>
+  <data name="FXL0061_Title" xml:space="preserve">
+    <value>Prefer a canonical BCL constant</value>
+  </data>
+  <data name="FXL0062_MessageFormat" xml:space="preserve">
+    <value>This lookup performs a redundant dictionary or set lookup</value>
+  </data>
+  <data name="FXL0062_Title" xml:space="preserve">
+    <value>Redundant dictionary or set lookup</value>
+  </data>
+  <data name="FXL0063_MessageFormat" xml:space="preserve">
+    <value>Prefer Any over comparing Count to zero</value>
+  </data>
+  <data name="FXL0063_Title" xml:space="preserve">
+    <value>Prefer Any over Count comparisons</value>
+  </data>
+  <data name="FXL0064_MessageFormat" xml:space="preserve">
+    <value>Avoid async void outside event handlers and framework callbacks</value>
+  </data>
+  <data name="FXL0064_Title" xml:space="preserve">
+    <value>Avoid async void</value>
+  </data>
+  <data name="FXL0065_MessageFormat" xml:space="preserve">
+    <value>Pass TaskCreationOptions.RunContinuationsAsynchronously to TaskCompletionSource</value>
+  </data>
+  <data name="FXL0065_Title" xml:space="preserve">
+    <value>TaskCompletionSource continuations should run asynchronously</value>
+  </data>
+  <data name="FXL0066_MessageFormat" xml:space="preserve">
+    <value>Specify StringComparison or a comparer</value>
+  </data>
+  <data name="FXL0066_Title" xml:space="preserve">
+    <value>String comparison should specify comparison rules</value>
+  </data>
+  <data name="FXL0067_MessageFormat" xml:space="preserve">
+    <value>Specify IFormatProvider or CultureInfo</value>
+  </data>
+  <data name="FXL0067_Title" xml:space="preserve">
+    <value>Formatting should specify a provider</value>
+  </data>
+  <data name="FXL0068_MessageFormat" xml:space="preserve">
+    <value>Observe, return, assign or explicitly discard the task</value>
+  </data>
+  <data name="FXL0068_Title" xml:space="preserve">
+    <value>Task result is not observed</value>
+  </data>
+  <data name="FXL0069_MessageFormat" xml:space="preserve">
+    <value>Specify a timeout or use a source-generated regex</value>
+  </data>
+  <data name="FXL0069_Title" xml:space="preserve">
+    <value>Regex without a timeout</value>
+  </data>
+  <data name="FXL0070_MessageFormat" xml:space="preserve">
+    <value>The equality and hash-code contract is incomplete</value>
+  </data>
+  <data name="FXL0070_Title" xml:space="preserve">
+    <value>Incomplete equality contract</value>
+  </data>
+  <data name="FXL0071_MessageFormat" xml:space="preserve">
+    <value>Materialize or restructure the enumerable to avoid multiple enumeration</value>
+  </data>
+  <data name="FXL0071_Title" xml:space="preserve">
+    <value>Enumerable is enumerated more than once</value>
+  </data>
+  <data name="FXL0072_MessageFormat" xml:space="preserve">
+    <value>Await asynchronous work before disposing its owner</value>
+  </data>
+  <data name="FXL0072_Title" xml:space="preserve">
+    <value>Await work before disposing</value>
+  </data>
+  <data name="FXL0073_MessageFormat" xml:space="preserve">
+    <value>Prefer async/await over directly returning an invocation result</value>
+  </data>
+  <data name="FXL0073_Title" xml:space="preserve">
+    <value>Avoid directly returning an invoked task</value>
+  </data>
+  <data name="FXL0074_MessageFormat" xml:space="preserve">
+    <value>ValueTask should not be stored or consumed more than once; use AsTask when reuse is required</value>
+  </data>
+  <data name="FXL0074_Title" xml:space="preserve">
+    <value>ValueTask should be consumed once</value>
+  </data>
+  <data name="FXL0075_MessageFormat" xml:space="preserve">
+    <value>The custom interpolated string handler does not follow the required constructor and append shape</value>
+  </data>
+  <data name="FXL0075_Title" xml:space="preserve">
+    <value>Incomplete custom interpolated string handler</value>
+  </data>
+  <data name="FXL0076_MessageFormat" xml:space="preserve">
+    <value>The collection expression target or builder contract is ambiguous</value>
+  </data>
+  <data name="FXL0076_Title" xml:space="preserve">
+    <value>Ambiguous collection expression target</value>
+  </data>
+  <data name="FXL0077_MessageFormat" xml:space="preserve">
+    <value>Local functions are nested more than two levels deep</value>
+  </data>
+  <data name="FXL0077_Title" xml:space="preserve">
+    <value>Local functions are nested too deeply</value>
+  </data>
+  <data name="FXL0078_MessageFormat" xml:space="preserve">
+    <value>Unrelated types share a public member contract; consider extracting an interface</value>
+  </data>
+  <data name="FXL0078_Title" xml:space="preserve">
+    <value>Unrelated types share a public member contract</value>
+  </data>
+  <data name="FXL0079_MessageFormat" xml:space="preserve">
+    <value>The inheritance chain is deeper than the configured threshold</value>
+  </data>
+  <data name="FXL0079_Title" xml:space="preserve">
+    <value>Inheritance chain is too deep</value>
+  </data>
+  <data name="FXL0080_MessageFormat" xml:space="preserve">
+    <value>The override does not directly call the non-abstract base implementation</value>
+  </data>
+  <data name="FXL0080_Title" xml:space="preserve">
+    <value>Override does not reuse the base implementation</value>
+  </data>
+  <data name="FXL0081_MessageFormat" xml:space="preserve">
+    <value>Sibling overrides contain the same logic; consider pulling it up</value>
+  </data>
+  <data name="FXL0081_Title" xml:space="preserve">
+    <value>Sibling overrides duplicate logic</value>
+  </data>
+  <data name="FXL0082_MessageFormat" xml:space="preserve">
+    <value>A range enumerator is available; prefer foreach over a numeric for loop</value>
+  </data>
+  <data name="FXL0082_Title" xml:space="preserve">
+    <value>Use a range-based foreach</value>
+  </data>
+</root>
