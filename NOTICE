@@ -1,0 +1,33 @@
+Fixalis
+Copyright (c) 2025-2026 Rekkonnect
+
+This repository contains the MIT-licensed source of the Fixalis analyzer
+package.
+
+Third-party components
+======================
+
+The following components are embedded in the public analyzer package or are
+used to build it. Each component remains under its own license, and its
+copyright notice is reproduced here.
+
+Analyzer payload:
+
+- Garyon (MIT) - Copyright (c) Alex Kalfakakos
+- RoseLynn (MIT) - Copyright (c) Alex Kalfakakos
+- RoseLynn.Analyzers (MIT) - Copyright (c) Alex Kalfakakos
+- RoseLynn.Analyzers.VS2019 (MIT) - Copyright (c) Alex Kalfakakos
+- RoseLynn.VS2019 (MIT) - Copyright (c) Alex Kalfakakos
+- Microsoft.Bcl.HashCode (MIT) - Copyright (c) .NET Foundation
+- System.Threading.Tasks.Dataflow (MIT) - Copyright (c) .NET Foundation
+
+Build-time only:
+
+- Microsoft.CodeAnalysis, Microsoft.CodeAnalysis.CSharp,
+  Microsoft.CodeAnalysis.Workspaces.Common, Microsoft.CodeAnalysis.Analyzers
+  (MIT) - Copyright (c) Microsoft Corporation
+- PolySharp (MIT) - Copyright (c) Sergio Pedri
+- Dentextist (MIT) - Copyright (c) Alex Kalfakakos
+
+The full MIT permission text is in LICENSE. The notices above are provided in
+addition to that text, as required by the respective licenses.

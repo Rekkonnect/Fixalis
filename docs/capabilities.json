@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "product": "Fixalis",
+  "version": "0.9.1",
+  "diagnostics": "every analyzer in the package is documented under docs/rules",
+  "tools": [
+    {
+      "id": "FXL0020",
+      "kind": "code-fix",
+      "diagnostic": "FXL0020",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Pass the accessible cancellation token (semantic safety unproven)"
+      ],
+      "reason": "Replaces a default cancellation-token argument with the first accessible parameter, field or property. Which token is correct depends on the application, so the action is labelled unproven."
+    },
+    {
+      "id": "FXL0022",
+      "kind": "code-fix",
+      "diagnostic": "FXL0022",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Use tuple syntax",
+        "Use value tuple syntax (semantic safety unproven)"
+      ],
+      "reason": "ValueTuple converts to equivalent tuple syntax, including flattened Rest markers. The Tuple action turns a reference type into a value tuple and is labelled unproven."
+    },
+    {
+      "id": "FXL0024",
+      "kind": "code-fix",
+      "diagnostic": "FXL0024",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Insert a cast to the expected tuple field names"
+      ],
+      "reason": "Inserts the explicit tuple cast that the analyzer treats as an intentional field-name reinterpretation. The runtime conversion is unchanged."
+    },
+    {
+      "id": "FXL0019",
+      "kind": "code-fix",
+      "diagnostic": "FXL0019",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Use 'is null'",
+        "Use 'is not null'"
+      ],
+      "reason": "Replaces a null equality comparison with the equivalent is-null pattern. The analyzer only reports reference types and null-safe operators."
+    },
+    {
+      "id": "FXL0035",
+      "kind": "code-fix",
+      "diagnostic": "FXL0035",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Move the constant to the right-hand side"
+      ],
+      "reason": "Swaps the operands and flips relational operators, which is equivalent for the comparisons the analyzer reports."
+    },
+    {
+      "id": "FXL0061",
+      "kind": "code-fix",
+      "diagnostic": "FXL0061",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Use Guid.Empty",
+        "Use TimeSpan.Zero",
+        "Use DateTime.UnixEpoch (semantic safety unproven)",
+        "Use Array.Empty<T>() (semantic safety unproven)"
+      ],
+      "reason": "Guid.Empty and TimeSpan.Zero are value-equivalent. DateTime.UnixEpoch changes the DateTimeKind and Array.Empty returns a shared instance, so those actions are labelled unproven."
+    },
+    {
+      "id": "FXL0025",
+      "kind": "code-fix",
+      "diagnostic": "FXL0025",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Remove this global using"
+      ],
+      "reason": "Removes exactly one global using per invocation and uses the classic batch fixer. Semantic safety is unproven because removing the using can break code."
+    },
+    {
+      "id": "FXL0029",
+      "kind": "code-fix",
+      "diagnostic": "FXL0029",
+      "status": "shipped",
+      "fixAll": "classic-batch",
+      "actions": [
+        "Use concrete type",
+        "Guard with try/catch"
+      ],
+      "reason": "Independent syntax and semantic rewrite. Both actions are local, non-overlapping, and use WellKnownFixAllProviders.BatchFixer."
+    }
+  ]
+}

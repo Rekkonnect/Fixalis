@@ -1,0 +1,108 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <IsPackable>true</IsPackable>
+
+    <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Title>Fixalis</Title>
+    <Authors>Rekkonnect</Authors>
+    <Copyright>Rekkonnect 2025-2026</Copyright>
+    <Version>0.9.1</Version>
+    <Description>Roslyn analyzers for C# that report async, reflection, API design and code-quality problems as you build, with a code fix for FXL0029.</Description>
+    <PackageTags>roslyn;analyzer;code-fix;async;code-quality;dotnet</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://fixalis.dev</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Rekkonnect/Fixalis</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <DevelopmentDependency>true</DevelopmentDependency>
+    <!-- The analyzer assemblies are packed once, by the TfmSpecificPackageFile
+         items below. The default build output would add a second copy of
+         Fixalis.dll under analyzers/dotnet/cs/netstandard2.0. Without the
+         build output there is no symbols package. -->
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageOutputPath>..\..\artifacts\</PackageOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup Label="README reference">
+    <None Include="..\..\README.public.md" Pack="true" PackagePath="README.md" />
+    <None Include="buildTransitive\Fixalis.props" Pack="true" PackagePath="buildTransitive\Fixalis.props" />
+  </ItemGroup>
+
+  <PropertyGroup Condition="$(Configuration)=='Debug'">
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <!--
+    The analyzer does not detect the pattern that RoseLynn uses, and falsely reports that diagnostics
+    are not reported by any analyzer
+  -->
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);RS2002;RS2003;NU5128</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AdditionalFiles Include="Analyzers\AnalyzerReleases.Shipped.md" />
+    <AdditionalFiles Include="Analyzers\AnalyzerReleases.Unshipped.md" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.Analyzers" Version="4.14.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.CodeAnalysis" Version="4.14.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.14.0" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="4.14.0" PrivateAssets="all" />
+    <PackageReference Include="PolySharp" Version="1.15.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Bcl.HashCode" Version="6.0.0" PrivateAssets="all" GeneratePathProperty="true" />
+    <PackageReference Include="System.Threading.Tasks.Dataflow" Version="10.0.0" PrivateAssets="all" GeneratePathProperty="true" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Analyzers\AnalyzerResources.Designer.cs" DesignTime="True" AutoGen="True" DependentUpon="AnalyzerResources.resx" />
+    <EmbeddedResource Update="Analyzers\AnalyzerResources.resx" Generator="ResXFileCodeGenerator" LastGenOutput="AnalyzerResources.Designer.cs" />
+  </ItemGroup>
+
+  <!-- Add the required packages -->
+  <ItemGroup>
+    <PackageReference Include="Garyon" Version="0.4.1" PrivateAssets="all" GeneratePathProperty="true" />
+    <PackageReference Include="RoseLynn.VS2019" Version="0.6.4.1" PrivateAssets="all" GeneratePathProperty="true" />
+    <PackageReference Include="RoseLynn.Analyzers.VS2019" Version="0.6.4.1" PrivateAssets="all" GeneratePathProperty="true" />
+    <PackageReference Include="RoseLynn" Version="0.6.4.1" PrivateAssets="all" GeneratePathProperty="true" />
+    <PackageReference Include="RoseLynn.Analyzers" Version="0.6.4.1" PrivateAssets="all" GeneratePathProperty="true" />
+
+    <None Include="$(PKGGaryon)\lib\netstandard2.0\*.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="$(PKGRoseLynn_VS2019)\lib\netstandard2.0\*.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="$(PKGRoseLynn_Analyzers_VS2019)\lib\netstandard2.0\*.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="$(PKGRoseLynn)\lib\netstandard2.0\*.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="$(PKGRoseLynn_Analyzers)\lib\netstandard2.0\*.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="$(PKGMicrosoft_Bcl_HashCode)\lib\netstandard2.0\Microsoft.Bcl.HashCode.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="$(PKGSystem_Threading_Tasks_Dataflow)\lib\netstandard2.0\System.Threading.Tasks.Dataflow.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+
+    <None Include="..\..\LICENSE" Pack="true" PackagePath="\" Condition="Exists('..\..\LICENSE')" />
+    <None Include="..\..\NOTICE" Pack="true" PackagePath="\" Condition="Exists('..\..\NOTICE')" />
+
+    <ProjectReference Include="..\Fixalis.Core\Fixalis.Core.csproj" PrivateAssets="all" />
+
+    <TfmSpecificPackageFile Include="$(OutputPath)\Fixalis.dll" PackagePath="analyzers/dotnet/cs" />
+    <TfmSpecificPackageFile Include="$(OutputPath)\Fixalis.Core.dll" PackagePath="analyzers/dotnet/cs" />
+    <TfmSpecificPackageFile Include="$(OutputPath)\Fixalis.InternalGenerators.Core.dll" PackagePath="analyzers/dotnet/cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Fixalis.InternalGenerators.Core\Fixalis.InternalGenerators.Core.csproj" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
