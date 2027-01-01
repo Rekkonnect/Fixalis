@@ -1,0 +1,23 @@
+<Project>
+
+  <ItemGroup>
+    <None Include="../../tools/*.*" Visible="false" Pack="true" PackagePath="tools" />
+  </ItemGroup>
+
+  <!--
+    The analyzer DLLs are globbed here, inside a target, so the glob is
+    evaluated after Build has produced them. An ItemGroup at file level would
+    be evaluated before the build runs, matching nothing on a clean checkout
+    and silently producing a package without the analyzer DLLs.
+  -->
+  <Target Name="IncludeAnalyzerBinaries" BeforeTargets="_GetPackageFiles">
+    <ItemGroup>
+      <None
+            Include="../../src/Fixalis.InternalGenerators/bin/$(Configuration)/$(TargetFramework)/*.dll"
+            Visible="false"
+            Pack="true"
+            PackagePath="analyzers/dotnet/cs" />
+    </ItemGroup>
+  </Target>
+
+</Project>

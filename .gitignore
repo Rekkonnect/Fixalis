@@ -1,0 +1,32 @@
+## Build output
+bin/
+obj/
+artifacts/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Local
+*.pfx
+*.snk
+.env
+.env.*
